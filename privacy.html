@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Privacy Policy · Laurel</title>
+<style>
+:root {color-scheme:light dark; --paper:#faf6ee; --ink:#261e18; --accent:#822f24; --rule:#d7cbb9}
+@media(prefers-color-scheme:dark) {:root {--paper:#141210; --ink:#f5ebdc; --accent:#efaa96; --rule:#50443b}}
+body {margin:auto; max-width:39rem; padding:clamp(1.2rem,5vw,4rem); background:var(--paper); color:var(--ink); font:1.125rem/1.6 Georgia,serif}
+header,footer {display:flex; justify-content:space-between; flex-wrap:wrap; align-items:baseline; gap:.6rem; border-bottom:1px solid var(--rule); padding:1rem 0}
+header strong {font-size:1.7rem; letter-spacing:-.04em}
+a {color:var(--accent); text-underline-offset:.17em}
+a:focus-visible {outline:2px solid; outline-offset:4px}
+h1,h2 {line-height:1.13; text-wrap:balance; font-weight:500; letter-spacing:-.03em}
+h1 {font-size:clamp(2.6rem,8vw,4rem); margin:2.6rem 0 .7rem}
+h2 {font-size:1.65rem; margin:2.2rem 0 .6rem}
+p {margin:.65rem 0 1rem}
+.lead {font-size:1.26rem; line-height:1.4}
+time,header a,footer {font: .94rem/1.5 system-ui,sans-serif}
+footer {margin-top:2.6rem; border-top:1px solid var(--rule); border-bottom:0}
+</style>
+</head>
+<body>
+<header><strong>Laurel</strong><a href="terms.html">Terms of Use</a></header>
+<main>
+<h1>Privacy Policy</h1>
+<p class="lead">What stays on your device, what you choose to share, and how long it lasts.</p>
+<time datetime="2026-12-14">Last updated December 14, 2026</time>
+<h2>Studying on your device</h2>
+<p>Laurel teaches traditional palmistry. Your notes, saved readings, hand labels, practice history, preferences and progress are stored locally. Laurel does not scan your palm or upload hand photos. Reminders use local notifications. Your device backups may include app data, depending on your Apple settings.</p>
+<p>You can delete saved entries in Notebook. Deleting the app removes its local data from that device. Offloading the app or cancelling a subscription does not erase your records. Manage backups separately through Apple.</p>
+<h2>When you ask for an AI review</h2>
+<p>Before your first submission, Laurel asks for your permission. If you decline, your review is not sent. You can still study and save work locally. Change your choice at any time in <strong>Laurel → Settings → AI review sharing</strong>. Turning it off blocks future submissions. It cannot recall data already sent.</p>
+<p>When you allow sharing and request a review, Laurel sends your interpretation and selected hand features to our server on Cloudflare. It passes your text, observations and exercise context, including any fictional practice case, to <strong>Anthropic’s Claude</strong> to generate feedback. A failed request may be retried. The separate hand label stays on your device. Anything you type in the submitted text travels with it, so leave out names, contact details and sensitive information about yourself or anyone else.</p>
+<h2>Access checks and usage limits</h2>
+<p>Laurel can check service availability using your App Store region. For reviews, our server verifies Apple’s signed app and purchase records to check access and prevent misuse. These records are separate from the material sent to Claude. Apple processes payments. Laurel does not receive your full payment card details.</p>
+<p>Cloudflare D1 holds a persistent Apple app transaction identifier, usage counts, time periods, timestamps and temporary request lock information. This lets us enforce free, monthly and hourly limits. We also count filtering events by reason without saving the text. Network providers may process technical information such as IP addresses to deliver and secure requests.</p>
+<h2>How long information is kept</h2>
+<p>Local records remain until removed. Our Worker processes review text and replies in memory and does not write them to D1 or application logs. D1 usage records currently have <strong>no automatic deletion schedule</strong>. A quota reset starts a new counting period and does not erase older records. Deleting the app does not delete server records.</p>
+<p>Under <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic’s standard API retention policy</a>, inputs and outputs are normally deleted within 30 days. Exceptions include legal obligations, usage-policy enforcement and different contractual terms. This period applies to Anthropic’s API data, separately from Laurel’s usage records.</p>
+<h2>Visiting these pages</h2>
+<p>These policy pages use no analytics scripts or advertising cookies. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> hosts them and logs visitors’ IP addresses for security.</p>
+<h2>Your choices</h2>
+<p>Laurel does not sell your data or use it for targeted advertising. Cloudflare and Anthropic may process data outside your country. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a> and <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a> for their practices.</p>
+<p>Depending on where you live, you may ask for access, correction, deletion or a copy of your data, object to processing or contact your privacy authority. We may need to verify your request and retain records required by law. We cannot retrieve records stored only on your device.</p>
+<h2>Contact Laurel</h2>
+<p>Laurel is published by <strong>NETY4WORK Yazılım Sanayi ve Ticaret Ltd. Şti.</strong> For privacy requests or questions about this policy, email <a href="mailto:laurelstudyapp@gmail.com">laurelstudyapp@gmail.com</a>. Please do not include private reading text or payment information.</p>
+</main>
+<footer>Laurel <a href="terms.html">Terms of Use</a></footer>
+</body>
+</html>
